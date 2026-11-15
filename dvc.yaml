@@ -14,3 +14,12 @@ stages:
     metrics:
       - data/processed/metrics.json:
           cache: false
+  index:
+    cmd: python scripts/build_index.py
+    deps:
+      - scripts/build_index.py
+      - retrieval
+      - configs/phase1.yaml
+      - data/processed/chunks.jsonl
+    outs:
+      - data/index
