@@ -27,11 +27,7 @@ class SentenceTransformerEmbedder:
         self._model = SentenceTransformer(model)
         self._prefix = query_prefix
         self._batch = batch_size
-        # Newer sentence-transformers renamed this method; support both names.
-        get_dim = getattr(self._model, "get_embedding_dimension", None)
-        if get_dim is None:
-            get_dim = self._model.get_sentence_embedding_dimension
-        self._dim = int(get_dim() or 0)
+        self._dim = int(self._model.get_sentence_embedding_dimension() or 0)
 
     @property
     def dim(self) -> int:
