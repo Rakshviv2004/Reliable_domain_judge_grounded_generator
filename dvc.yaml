@@ -23,3 +23,15 @@ stages:
       - data/processed/chunks.jsonl
     outs:
       - data/index
+  eval_retrieval:
+    cmd: python scripts/evaluate.py retrieval
+    deps:
+      - scripts/evaluate.py
+      - evaluation
+      - retrieval
+      - configs/phase1.yaml
+      - data/index
+      - data/gold
+    metrics:
+      - reports/retrieval.json:
+          cache: false

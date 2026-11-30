@@ -1,0 +1,117 @@
+{
+  "gate": {
+    "mean_top_score_answerable": 5.226,
+    "mean_top_score_unanswerable": -5.4235,
+    "mode": "hybrid_rerank",
+    "n_answerable_like": 25,
+    "n_unanswerable": 7,
+    "suggested_min_score": 3.067220449447632
+  },
+  "modes": {
+    "bm25": {
+      "chunk_level": {
+        "hit@1": 0.0,
+        "hit@10": 0.0,
+        "hit@3": 0.0,
+        "hit@5": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "recall@1": 0.0,
+        "recall@10": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0
+      },
+      "doc_level": {
+        "hit@1": 0.0,
+        "hit@10": 0.0,
+        "hit@3": 0.0,
+        "hit@5": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "recall@1": 0.0,
+        "recall@10": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0
+      }
+    },
+    "dense": {
+      "chunk_level": {
+        "hit@1": 0.8,
+        "hit@10": 1.0,
+        "hit@3": 0.96,
+        "hit@5": 0.96,
+        "mrr": 0.8733,
+        "ndcg@10": 0.9047,
+        "recall@1": 0.8,
+        "recall@10": 1.0,
+        "recall@3": 0.96,
+        "recall@5": 0.96
+      },
+      "doc_level": {
+        "hit@1": 0.8,
+        "hit@10": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.8867,
+        "ndcg@10": 0.9157,
+        "recall@1": 0.8,
+        "recall@10": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0
+      }
+    },
+    "hybrid": {
+      "chunk_level": {
+        "hit@1": 0.8,
+        "hit@10": 1.0,
+        "hit@3": 0.96,
+        "hit@5": 0.96,
+        "mrr": 0.8733,
+        "ndcg@10": 0.9047,
+        "recall@1": 0.8,
+        "recall@10": 1.0,
+        "recall@3": 0.96,
+        "recall@5": 0.96
+      },
+      "doc_level": {
+        "hit@1": 0.8,
+        "hit@10": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.8867,
+        "ndcg@10": 0.9157,
+        "recall@1": 0.8,
+        "recall@10": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0
+      }
+    },
+    "hybrid_rerank": {
+      "chunk_level": {
+        "hit@1": 1.0,
+        "hit@10": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "recall@1": 1.0,
+        "recall@10": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0
+      },
+      "doc_level": {
+        "hit@1": 1.0,
+        "hit@10": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "recall@1": 1.0,
+        "recall@10": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0
+      }
+    }
+  },
+  "n_items": 25
+}
