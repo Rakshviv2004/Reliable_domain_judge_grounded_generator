@@ -6,3 +6,7 @@ pyyaml
 python-dotenv
 wandb
 dvc
+rank-bm25>=0.2.2
+sentence-transformers>=6.3.0
+numpy>=2.4.6
+openai>=3.51.0
