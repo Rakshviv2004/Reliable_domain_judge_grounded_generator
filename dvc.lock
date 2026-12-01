@@ -18,7 +18,7 @@ stages:
       nfiles: 13
     - path: ingestion
       hash: md5
-      md5: c1bc99ffc52cc1a13921741055a37fc9.dir
+      md5: 0b1b63e260796779f95df445f1c49cc8.dir
       size: 80718
       nfiles: 31
     - path: scripts/ingest_corpus.py
@@ -42,3 +42,65 @@ stages:
       hash: md5
       md5: 32c77cee8367badba72c32685aec7eec
       size: 518
+  index:
+    cmd: python scripts/build_index.py
+    deps:
+    - path: configs/phase1.yaml
+      hash: md5
+      md5: 97bfb8b72d605de0fb297adfa6975a99
+      size: 207
+    - path: data/processed/chunks.jsonl
+      hash: md5
+      md5: 0728181b66666c39964219e0835050bb
+      size: 43378
+    - path: retrieval
+      hash: md5
+      md5: 3c36fc1a33bab98299a2c97bb246d86e.dir
+      size: 42955
+      nfiles: 18
+    - path: scripts/build_index.py
+      hash: md5
+      md5: 782913fa0c4a1c8f44c952f0baccb2ee
+      size: 1579
+    outs:
+    - path: data/index
+      hash: md5
+      md5: c8961598b4df9fa2a6f881f3b34c7be4.dir
+      size: 50430
+      nfiles: 3
+  eval_retrieval:
+    cmd: python scripts/evaluate.py retrieval
+    deps:
+    - path: configs/phase1.yaml
+      hash: md5
+      md5: 97bfb8b72d605de0fb297adfa6975a99
+      size: 207
+    - path: data/gold
+      hash: md5
+      md5: 643ad744529f0529f17266feba0804a6.dir
+      size: 484234
+      nfiles: 6
+    - path: data/index
+      hash: md5
+      md5: c8961598b4df9fa2a6f881f3b34c7be4.dir
+      size: 50430
+      nfiles: 3
+    - path: evaluation
+      hash: md5
+      md5: ddf85db055d7e7cc00de55c24e7ffa0c.dir
+      size: 82559
+      nfiles: 18
+    - path: retrieval
+      hash: md5
+      md5: 3c36fc1a33bab98299a2c97bb246d86e.dir
+      size: 42955
+      nfiles: 18
+    - path: scripts/evaluate.py
+      hash: md5
+      md5: 8e2cc5ec57cfeba0a3fbc8cb6d1169e6
+      size: 10647
+    outs:
+    - path: reports/retrieval.json
+      hash: md5
+      md5: 3de3dcfbc8f3db4dfb8bc6d1339e8e4b
+      size: 2501

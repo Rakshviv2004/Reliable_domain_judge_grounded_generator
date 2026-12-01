@@ -1,0 +1,12 @@
+{
+  "by_qtype": {
+    "answerable": 15,
+    "trap": 10,
+    "unanswerable": 7
+  },
+  "kappa": 1.0,
+  "n_disagreements": 0,
+  "n_items": 32,
+  "n_reviewed": 32,
+  "verified": true
+}

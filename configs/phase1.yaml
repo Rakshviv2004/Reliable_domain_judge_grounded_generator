@@ -1,0 +1,15 @@
+
+gold:
+  splits: ["gold"]
+  target_items: 300
+  overgenerate: 1.4
+  mix:
+    answerable: 0.50
+    trap: 0.30
+    unanswerable: 0.20
+  seed: 42
+  min_chunk_words: 60
+
+judges:
+  seed: 42
+  max_bad_per_item: 2
