@@ -17,7 +17,7 @@ The generator and judge use different base models and different training data, t
 | Phase | Scope | Status |
 |---|---|---|
 | 0 | Environment, CI, DVC, W&B, corpus ingestion pipeline, tests | In progress |
-| 1 | Retrieval (BM25, dense, reranker), gold set, baseline judges | Planned |
+| 1 | Retrieval (BM25, dense, reranker), gold set, baseline judges | In progress |
 | 2 | Training datasets (SFT, preference, judge corruptions) | Planned |
 | 3 | Fine-tuning (embedder, judge, generator) and ablations | Planned |
 | 4 | Serving (OpenAI-compatible endpoints), orchestrator, benchmarks | Planned |
